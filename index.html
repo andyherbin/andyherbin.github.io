@@ -211,7 +211,7 @@
     <div class="actions">
       <a class="button" href="Herbin_Resume.pdf">Download resume (PDF)</a>
       <a href="https://www.linkedin.com/in/andyherbin/">LinkedIn</a>
-      <a href="mailto:andy@andyherbin.com">andy@andyherbin.com</a>
+      <a class="em" href="https://www.linkedin.com/in/andyherbin/">Email me</a>
     </div>
   </div>
 </header>
@@ -277,7 +277,7 @@
     <h2 id="contact">Contact</h2>
     <div class="section-body">
       <ul class="plain">
-        <li><strong>Email.</strong> <a href="mailto:andy@andyherbin.com">andy@andyherbin.com</a></li>
+        <li><strong>Email.</strong> <a class="em" href="https://www.linkedin.com/in/andyherbin/">Email me</a></li>
         <li><strong>LinkedIn.</strong> <a href="https://www.linkedin.com/in/andyherbin/">linkedin.com/in/andyherbin</a></li>
         <li><strong>GitHub.</strong> <a href="https://github.com/andyherbin">github.com/andyherbin</a></li>
       </ul>
@@ -287,5 +287,12 @@
 </main>
 
 <footer>Andy (Andrea) Herbin</footer>
+<script>
+  document.querySelectorAll("a.em").forEach(function (a) {
+    var e = ["andy", "andyherbin.com"].join("@");
+    a.href = "mailto:" + e;
+    a.textContent = e;
+  });
+</script>
 </body>
 </html>
