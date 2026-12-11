@@ -38,6 +38,6 @@ Coming soon.
 
 - Email: [andy@andyherbin.com](mailto:andy@andyherbin.com)
 - LinkedIn: [linkedin.com/in/andyherbin](https://www.linkedin.com/in/andyherbin/)
-- GitHub: [@cyberandy-code](https://github.com/cyberandy-code)
+- GitHub: [@andyherbin](https://github.com/andyherbin)
 
 *Based in Jacksonville, FL. Open to remote roles.*
