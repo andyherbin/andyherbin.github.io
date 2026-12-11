@@ -1,38 +1,38 @@
 # Andy Herbin
 
-**AI risk & governance · Program management · Former U.S. Army Intelligence Officer**
+**Program management for AI risk & controls · PMP · AIGP · Former U.S. Army Intelligence Officer**
 
-I help organizations figure out where AI can go wrong and build the controls, programs, and processes that catch it early. My background spans a decade of military intelligence, four years at Google, and an MIT Sloan MBA. Across all of it, my job has been to turn messy, high-stakes information into decisions people can act on.
+I run programs that help organizations find where AI can go wrong and build the controls that catch it early. I bring a decade of military intelligence, four years at Google, and an MIT Sloan MBA. In each of those roles, my job was to turn messy, high-stakes information into decisions people could act on.
+
+[Resume (PDF)](https://drive.google.com/file/d/1Q-KhZywdSBYrkLYYuFd_Op3cWqPzee3J/view) · [LinkedIn](https://www.linkedin.com/in/andyherbin/)
 
 ---
 
 ## What I work on
 
-- **AI risk & controls.** Mapping where AI systems can fail, and designing the governance and oversight to manage it.
 - **Program management.** Running cross-functional work from scoping through delivery.
+- **AI risk & controls.** Threat modeling AI systems, building risk registers, and mapping them to OWASP, MITRE ATLAS, and NIST AI RMF.
 - **Strategic and geopolitical risk.** Applying an intelligence analyst's lens to emerging technology.
-
-## Background
-
-- **Golden Thread Intel.** Founder: AI governance, strategic intelligence, and risk consulting.
-- **Google.** Solutions Consultant, Content Operations (Workspace). Led content for Chat, Drive, Vids and other products, and started an AI adoption effort on my own initiative.
-- **U.S. Army.** Intelligence Officer for 10 years, supporting EUCOM and CENTCOM, including the Defense Intelligence Agency at CENTCOM. Started my career as an intelligence analyst.
-- **MIT Sloan.** MBA with a data and analytics concentration.
-- **Wellesley College.** BA, International Relations.
-
-**Certifications:** AIGP (IAPP Artificial Intelligence Governance Professional) · PMP
 
 ## Projects
 
 | Project | What it is |
 |---|---|
-| [COJ AI Assessment](LINK) | [One line: what you assessed, for whom, and what it found.] |
-| [Job Search System](LINK) | An open-source Claude plugin that scouts roles, tailors resumes, and tracks applications. |
-| [Radical Optionality War Game](LINK) | A tabletop exercise applying the "Radical Optionality" framework to state-level AI governance, through a Florida lens. |
+| [City of Jacksonville AI Threat Model](https://github.com/andyherbin/coj-ai-threat-model) | An outside-in assessment of how a city government's AI use could fail or be exploited, built from public sources. Key judgments, a CRISC-style risk register, and mappings to OWASP LLM Top 10 (2026), MITRE ATLAS, and NIST AI RMF. |
+| [State AI Governance War Game](https://github.com/andyherbin/state-ai-governance-wargame) | A multi-method war game (matrix game, red team, Monte Carlo robustness model) on how U.S. states can prepare for AI under deep uncertainty, with an open model and data. |
+| [Job Search System](https://github.com/andyherbin/job-search-system) | A human-in-the-loop job search system built as a Claude plugin. Claude scouts roles, tailors resumes, and keeps the records. You make every decision and submit every application. |
 
-## Writing
+## Experience
 
-Coming soon.
+- **Independent AI risk research** (2026–present). Red-team reviews of AI-enabled intelligence system proposals, plus the public projects above.
+- **Google, Senior Solutions Consultant** (2022–2026). Owned self-help strategy for Chat, Drive, Vids, and other Workspace apps. Led 11 A/B experiments that lifted Google Chat's self-help satisfaction from 38% to 46%. Built an AI Studio app that replaced a 3,318-task manual review. Took on Gemini adoption work beyond my core scope. Rated Outstanding Impact, 2024 and 2025.
+- **U.S. Army, Intelligence Officer** (10 years). Managed intelligence production for 108 people supporting Operation Inherent Resolve at U.S. Central Command, and contributed to executive products including the President's Daily Brief. Served as an intelligence and security officer in U.S. Army Europe, and led the NSA accreditation of two secure facilities. Started my career as an intelligence analyst.
+
+## Education & certifications
+
+- **MIT Sloan.** MBA, data and analytics concentration.
+- **Wellesley College.** BA, International Relations.
+- **Certifications:** PMP · AIGP
 
 ## Contact
 
@@ -40,4 +40,4 @@ Coming soon.
 - LinkedIn: [linkedin.com/in/andyherbin](https://www.linkedin.com/in/andyherbin/)
 - GitHub: [@andyherbin](https://github.com/andyherbin)
 
-*Based in Jacksonville, FL. Open to remote roles.*
+*Based in Jacksonville, FL. Open to remote or Jacksonville-hybrid roles.*
