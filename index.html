@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Andy Herbin | AI risk and program management</title>
+<meta name="description" content="Andy (Andrea) Herbin: program manager for AI risk and controls. Former U.S. Army intelligence officer, Google, MIT Sloan MBA. PMP and AIGP certified.">
+<meta property="og:title" content="Andy Herbin | AI risk and program management">
+<meta property="og:description" content="Program manager for AI risk and controls. Former U.S. Army intelligence officer, Google, MIT Sloan MBA.">
+<meta property="og:url" content="https://andyherbin.github.io/">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2317242E'/%3E%3Cpath d='M6 22c4-9 9-12 20-12M6 26c5-7 10-9 20-9' stroke='%23D9A21B' stroke-width='2' fill='none'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #EEF0EA;
+    --ink: #17242E;
+    --slate: #4D5B66;
+    --contour: #BCC6B6;
+    --signal: #D9A21B;
+    --deep: #24465A;
+    --sans: "Archivo", "Helvetica Neue", Arial, sans-serif;
+    --serif: "Newsreader", Georgia, serif;
+    --measure: 38rem;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--serif);
+    font-size: 1.1875rem;
+    line-height: 1.6;
+  }
+  a { color: var(--ink); text-decoration-color: var(--signal); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+  a:hover { color: var(--deep); }
+  a:focus-visible { outline: 3px solid var(--signal); outline-offset: 3px; border-radius: 2px; }
+
+  /* Hero: the map */
+  .hero {
+    position: relative;
+    overflow: hidden;
+    border-bottom: 1px solid var(--contour);
+  }
+  .topo {
+    position: absolute; inset: 0;
+    width: 100%; height: 100%;
+    pointer-events: none;
+  }
+  .topo .c { fill: none; stroke: var(--contour); stroke-width: 1; }
+  .topo .c.major { stroke: #A3AF9C; stroke-width: 1.6; }
+  .topo .peak { fill: var(--signal); }
+  .hero-inner {
+    position: relative;
+    max-width: 72rem;
+    margin: 0 auto;
+    padding: 6.5rem 1.5rem 4.5rem;
+  }
+  .name {
+    font-family: var(--sans);
+    font-stretch: 62%;
+    font-weight: 800;
+    font-size: clamp(4rem, 13vw, 9.5rem);
+    line-height: 0.86;
+    letter-spacing: -0.01em;
+    margin: 0;
+  }
+  .role {
+    font-family: var(--sans);
+    font-stretch: 100%;
+    font-weight: 500;
+    font-size: 1.125rem;
+    color: var(--slate);
+    margin: 1.25rem 0 2.5rem;
+  }
+  .bluf {
+    max-width: var(--measure);
+    border-left: 4px solid var(--signal);
+    padding: 0.25rem 0 0.25rem 1.25rem;
+    margin: 0;
+    background: color-mix(in srgb, var(--paper) 82%, transparent);
+  }
+  .bluf h2 {
+    font-family: var(--sans);
+    font-weight: 700;
+    font-size: 0.95rem;
+    margin: 0 0 0.35rem;
+    color: var(--deep);
+  }
+  .bluf p { margin: 0; font-size: 1.3rem; line-height: 1.5; }
+  .actions { display: flex; flex-wrap: wrap; gap: 0.75rem 1.5rem; margin-top: 2.25rem; font-family: var(--sans); font-weight: 600; }
+  .button {
+    display: inline-block;
+    background: var(--ink); color: var(--paper);
+    padding: 0.7rem 1.2rem; text-decoration: none; border-radius: 3px;
+  }
+  .button:hover { background: var(--deep); color: var(--paper); }
+  .actions a:not(.button) { padding: 0.7rem 0; }
+
+  /* Body: section label in the margin, content to the right */
+  main { max-width: 72rem; margin: 0 auto; padding: 1rem 1.5rem 4rem; }
+  .section {
+    display: grid;
+    grid-template-columns: 13rem minmax(0, 1fr);
+    gap: 2rem;
+    padding: 3.5rem 0;
+    border-bottom: 1px solid var(--contour);
+  }
+  .section:last-of-type { border-bottom: 0; }
+  .section > h2 {
+    font-family: var(--sans);
+    font-stretch: 75%;
+    font-weight: 700;
+    font-size: 1.6rem;
+    line-height: 1.1;
+    margin: 0.2rem 0 0;
+  }
+  .section-body { max-width: 46rem; }
+
+  .project { padding: 0 0 2.25rem; }
+  .project + .project { padding-top: 2.25rem; border-top: 1px dashed var(--contour); }
+  .project h3 {
+    font-family: var(--sans);
+    font-weight: 700;
+    font-size: 1.45rem;
+    line-height: 1.2;
+    margin: 0 0 0.5rem;
+  }
+  .project h3 a { text-decoration: none; }
+  .project h3 a:hover { text-decoration: underline; text-decoration-color: var(--signal); }
+  .project p { margin: 0 0 0.75rem; max-width: var(--measure); }
+  .tags { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 0.4rem; font-family: var(--sans); font-size: 0.85rem; }
+  .tags li { border: 1px solid var(--slate); color: var(--slate); padding: 0.1rem 0.55rem; border-radius: 999px; }
+
+  .job { margin: 0 0 2rem; }
+  .job:last-child { margin-bottom: 0; }
+  .job-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 1rem; align-items: baseline; }
+  .job h3 { font-family: var(--sans); font-weight: 700; font-size: 1.2rem; margin: 0; }
+  .job .when { font-family: var(--sans); font-size: 0.95rem; color: var(--slate); }
+  .job p { margin: 0.35rem 0 0; max-width: var(--measure); }
+
+  .plain { list-style: none; padding: 0; margin: 0; }
+  .plain li { margin: 0 0 0.6rem; }
+  .plain strong { font-family: var(--sans); font-weight: 700; }
+
+  footer { max-width: 72rem; margin: 0 auto; padding: 0 1.5rem 3rem; font-family: var(--sans); font-size: 0.9rem; color: var(--slate); }
+
+  /* One orchestrated moment: contours draw in on load */
+  @media (prefers-reduced-motion: no-preference) {
+    .topo .c { stroke-dasharray: 2400; stroke-dashoffset: 2400; animation: draw 2.4s ease-out forwards; }
+    .topo .c:nth-child(3n) { animation-delay: .15s; }
+    .topo .c:nth-child(3n+1) { animation-delay: .3s; }
+    @keyframes draw { to { stroke-dashoffset: 0; } }
+  }
+
+  @media (max-width: 760px) {
+    body { font-size: 1.0625rem; }
+    .hero-inner { padding: 4rem 1.25rem 3rem; }
+    .bluf p { font-size: 1.15rem; }
+    main { padding: 0 1.25rem 3rem; }
+    .section { grid-template-columns: 1fr; gap: 1rem; padding: 2.5rem 0; }
+    .topo { opacity: .6; }
+  }
+</style>
+</head>
+<body>
+<header class="hero">
+  <svg class="topo" viewBox="0 0 1200 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<path class="c" d="M0,147 L5,145 L11,141 L17,136 L21,131 L25,125 L29,116 L31,111 L33,101 L35,91 L36,86 L37,76 L39,66 L40,56 L41,50 L43,40 L44,30 L45,25 L48,15 L50,7 L52,0"/>
+<path class="c" d="M0,308 L4,303 L9,298 L15,293 L20,289 L25,286 L30,283 L39,278 L45,275 L50,272 L60,268 L65,265 L70,263 L80,257 L85,255 L90,252 L97,247 L104,242 L110,238 L115,233 L121,228 L126,223 L130,217 L133,212 L136,207 L141,197 L142,192 L145,182 L146,177 L146,167 L146,157 L146,148 L145,141 L143,131 L141,123 L139,116 L136,106 L134,101 L131,91 L129,86 L127,76 L126,70 L124,61 L123,50 L123,40 L124,30 L126,23 L128,15 L131,9 L136,0"/>
+<path class="c" d="M22,520 L20,512 L19,505 L18,495 L17,485 L17,475 L17,464 L18,454 L19,444 L20,434 L20,429 L22,419 L24,409 L26,404 L29,394 L30,389 L34,379 L37,374 L40,367 L45,359 L49,353 L54,348 L58,343 L63,338 L69,333 L75,328 L80,324 L85,320 L90,316 L95,313 L103,308 L110,303 L115,300 L121,297 L126,293 L134,288 L141,283 L146,279 L151,275 L156,270 L161,266 L166,260 L171,255 L176,248 L180,242 L183,237 L186,232 L191,222 L193,217 L196,209 L198,202 L201,192 L202,187 L204,177 L205,167 L206,157 L206,151 L206,141 L207,131 L207,121 L206,111 L206,101 L206,91 L206,81 L207,71 L208,61 L210,50 L212,45 L216,35 L218,30 L221,25 L226,18 L231,12 L236,6 L241,1"/>
+<path class="c major" d="M82,520 L79,515 L75,508 L72,500 L70,495 L67,485 L65,475 L65,470 L64,459 L64,449 L65,441 L66,434 L68,424 L70,418 L74,409 L76,404 L80,395 L84,389 L88,384 L91,379 L96,374 L100,369 L106,363 L111,358 L117,353 L124,348 L130,343 L136,340 L141,336 L146,333 L152,328 L159,323 L166,318 L171,315 L176,311 L181,307 L186,302 L191,298 L196,292 L201,287 L206,281 L211,274 L215,268 L218,263 L221,257 L226,248 L228,242 L231,235 L234,227 L236,220 L238,212 L241,202 L242,197 L244,187 L246,178 L247,172 L249,162 L251,151 L252,146 L254,136 L256,126 L257,121 L259,111 L261,104 L263,96 L266,88 L269,81 L271,76 L276,66 L279,61 L281,56 L286,48 L291,41 L295,35 L299,30 L303,25 L307,20 L311,15 L316,9 L321,3"/>
+<path class="c" d="M154,520 L149,515 L144,510 L140,505 L136,500 L131,492 L126,485 L124,480 L121,470 L120,464 L119,454 L120,444 L121,439 L123,429 L126,423 L130,414 L133,409 L137,404 L141,399 L146,394 L151,389 L156,384 L162,379 L169,374 L175,369 L181,365 L186,361 L191,357 L196,353 L203,348 L209,343 L215,338 L221,333 L226,328 L230,323 L234,318 L238,313 L242,308 L246,301 L250,293 L253,288 L256,280 L259,273 L261,267 L264,257 L266,250 L268,242 L271,232 L272,227 L274,217 L276,208 L278,202 L280,192 L281,185 L283,177 L285,167 L287,162 L289,151 L291,145 L294,136 L296,130 L299,121 L301,116 L306,106 L308,101 L311,95 L316,86 L319,81 L322,76 L326,69 L331,62 L336,56 L340,50 L344,45 L347,40 L351,35 L356,29 L362,22 L367,16 L371,10 L374,5 L378,0"/>
+<path class="c" d="M308,520 L303,515 L298,510 L292,505 L286,501 L281,498 L276,495 L267,490 L261,486 L256,483 L250,480 L243,475 L238,470 L233,464 L231,459 L229,449 L231,440 L234,434 L238,429 L243,424 L248,419 L253,414 L259,409 L263,404 L268,399 L272,394 L276,387 L280,379 L282,374 L286,363 L287,358 L290,348 L291,342 L293,333 L294,323 L296,313 L297,308 L298,298 L299,288 L300,278 L301,269 L302,263 L303,252 L305,242 L306,232 L307,227 L308,217 L310,207 L311,201 L313,192 L316,182 L317,177 L320,167 L321,161 L325,151 L326,146 L330,136 L333,131 L336,123 L340,116 L343,111 L346,104 L351,96 L355,91 L358,86 L362,80 L367,73 L372,66 L376,61 L380,56 L383,50 L387,45 L392,39 L397,33 L402,26 L406,20 L409,15 L413,10 L417,5"/>
+<path class="c" d="M440,520 L437,510 L436,505 L433,495 L432,489 L429,480 L427,472 L424,464 L422,457 L419,449 L417,444 L412,434 L410,429 L407,423 L402,414 L399,409 L396,404 L392,397 L387,389 L383,384 L380,379 L376,374 L372,366 L367,358 L364,353 L362,348 L357,338 L354,333 L351,326 L349,318 L346,310 L345,303 L343,293 L341,285 L341,278 L340,268 L339,257 L339,247 L340,237 L340,227 L341,217 L342,212 L344,202 L346,192 L347,187 L349,177 L351,170 L354,162 L356,155 L360,146 L362,141 L367,133 L370,126 L373,121 L377,114 L382,106 L385,101 L388,96 L392,91 L397,84 L402,76 L406,71 L410,66 L413,61 L417,56 L422,49 L427,42 L431,35 L435,30 L439,25 L442,20 L447,13 L452,6 L456,0"/>
+<path class="c major" d="M495,520 L492,515 L487,505 L484,500 L482,494 L478,485 L476,480 L472,470 L470,464 L467,456 L465,449 L462,443 L458,434 L456,429 L452,419 L450,414 L447,408 L442,399 L439,394 L437,389 L432,380 L428,374 L425,369 L422,363 L417,355 L413,348 L410,343 L407,338 L402,330 L398,323 L395,318 L392,311 L388,303 L386,298 L382,288 L381,283 L378,273 L377,266 L375,257 L374,247 L373,237 L373,227 L374,217 L375,207 L377,197 L378,192 L380,182 L382,177 L385,167 L387,162 L391,151 L393,146 L397,139 L401,131 L404,126 L407,121 L412,113 L416,106 L419,101 L423,96 L427,90 L432,82 L437,76 L440,71 L444,66 L447,61 L452,54 L457,47 L461,40 L465,35 L468,30 L472,25 L477,18 L482,11 L486,5 L489,0"/>
+<path class="c" d="M535,520 L531,515 L527,510 L522,502 L518,495 L515,490 L512,483 L508,475 L506,470 L502,461 L499,454 L497,449 L493,439 L491,434 L487,424 L485,419 L482,412 L479,404 L477,399 L472,389 L470,384 L467,378 L462,369 L460,363 L457,358 L452,349 L449,343 L446,338 L442,330 L438,323 L435,318 L432,312 L427,303 L425,298 L422,290 L419,283 L417,278 L413,268 L412,261 L410,252 L408,242 L407,232 L407,222 L408,212 L409,202 L410,192 L412,186 L414,177 L417,169 L420,162 L422,156 L426,146 L429,141 L432,135 L437,126 L440,121 L443,116 L447,110 L452,102 L456,96 L459,91 L462,86 L467,79 L472,71 L476,66 L479,61 L483,56 L487,49 L492,42 L496,35 L500,30 L503,25 L507,20 L512,13 L517,6 L522,0"/>
+<path class="c" d="M1164,0 L1169,5 L1173,10 L1177,15 L1181,20 L1185,26 L1190,35 L1193,40 L1195,45 L1199,56"/>
+<path class="c" d="M570,520 L565,515 L560,510 L556,505 L552,500 L547,493 L542,485 L539,480 L537,475 L532,466 L529,459 L527,454 L522,444 L520,439 L517,431 L514,424 L512,418 L509,409 L507,404 L503,394 L501,389 L497,379 L495,374 L492,367 L488,358 L486,353 L482,344 L479,338 L477,333 L472,323 L470,318 L467,311 L463,303 L461,298 L457,288 L455,283 L452,275 L449,268 L447,259 L445,252 L443,242 L442,232 L442,227 L442,217 L442,211 L443,202 L444,192 L447,182 L448,177 L451,167 L453,162 L457,153 L460,146 L462,141 L467,132 L470,126 L473,121 L477,114 L482,106 L485,101 L488,96 L492,90 L497,82 L501,76 L504,71 L507,66 L512,58 L517,50 L520,45 L524,40 L527,35 L532,28 L537,22 L542,15 L546,10 L550,5 L554,0"/>
+<path class="c" d="M1125,0 L1132,5 L1137,10 L1143,15 L1148,20 L1152,25 L1156,30 L1160,35 L1165,43 L1169,50 L1172,56 L1175,63 L1178,71 L1180,78 L1182,86 L1184,96 L1185,101 L1187,111 L1188,121 L1189,131 L1190,141 L1190,148 L1190,157 L1191,167 L1192,177 L1192,187 L1193,197 L1194,207 L1195,216 L1196,222 L1197,232 L1199,242 L1200,249"/>
+<path class="c" d="M1200,503 L1195,507 L1190,511 L1183,515 L1175,520"/>
+<path class="c" d="M603,520 L597,516 L592,511 L587,506 L582,501 L577,495 L573,490 L569,485 L566,480 L562,474 L557,466 L554,459 L551,454 L547,445 L545,439 L542,434 L539,424 L537,419 L533,409 L531,404 L528,394 L526,389 L522,379 L521,374 L517,363 L516,358 L512,348 L510,343 L507,334 L505,328 L502,320 L500,313 L497,306 L494,298 L492,292 L489,283 L487,276 L485,268 L482,258 L481,252 L479,242 L478,232 L477,222 L478,212 L478,202 L480,192 L482,182 L484,177 L487,167 L488,162 L492,152 L495,146 L497,141 L502,131 L504,126 L507,121 L512,111 L515,106 L518,101 L522,93 L526,86 L529,81 L532,76 L537,68 L542,61 L545,56 L548,50 L552,45 L557,37 L562,31 L566,25 L570,20 L575,15 L579,10 L584,5 L589,0"/>
+<path class="c major" d="M1081,0 L1089,5 L1095,9 L1100,12 L1105,16 L1110,20 L1116,25 L1122,30 L1127,35 L1131,40 L1136,45 L1140,51 L1145,59 L1149,66 L1151,71 L1155,78 L1158,86 L1160,92 L1162,101 L1165,111 L1166,116 L1168,126 L1169,136 L1170,144 L1171,151 L1172,162 L1173,172 L1174,182 L1175,192 L1175,197 L1176,207 L1177,217 L1179,227 L1180,236 L1181,242 L1183,252 L1185,263 L1186,268 L1188,278 L1190,284 L1192,293 L1195,301 L1197,308 L1200,317"/>
+<path class="c major" d="M1200,474 L1195,480 L1190,485 L1185,490 L1180,494 L1175,497 L1170,500 L1162,505 L1155,508 L1150,510 L1140,514 L1135,516 L1125,518 L1116,520"/>
+<path class="c major" d="M637,520 L629,515 L623,511 L618,507 L613,502 L608,498 L603,493 L597,487 L592,481 L587,475 L584,470 L581,464 L577,459 L572,450 L570,444 L567,439 L563,429 L561,424 L557,414 L555,409 L552,399 L551,394 L547,384 L546,379 L543,369 L542,363 L539,353 L537,347 L535,338 L532,328 L531,323 L529,313 L527,307 L525,298 L523,288 L522,283 L519,273 L518,263 L517,257 L516,247 L515,237 L514,227 L514,217 L515,207 L516,197 L517,192 L519,182 L522,172 L523,167 L527,157 L529,151 L532,142 L535,136 L537,131 L541,121 L544,116 L547,109 L551,101 L554,96 L557,90 L562,81 L565,76 L568,71 L572,63 L577,56 L581,50 L584,45 L588,40 L592,35 L597,29 L603,23 L608,18 L613,13 L618,8 L623,4"/>
+<path class="c" d="M1025,0 L1034,4 L1039,6 L1048,10 L1054,13 L1059,16 L1067,20 L1074,25 L1079,28 L1085,31 L1090,35 L1096,40 L1102,45 L1107,50 L1112,56 L1116,61 L1120,66 L1125,73 L1129,81 L1132,86 L1135,91 L1139,101 L1141,106 L1144,116 L1145,121 L1147,131 L1149,141 L1150,146 L1152,157 L1153,167 L1155,177 L1155,182 L1156,192 L1157,202 L1159,212 L1160,221 L1161,227 L1162,237 L1164,247 L1165,255 L1166,263 L1168,273 L1170,280 L1172,288 L1174,298 L1176,303 L1179,313 L1180,318 L1183,328 L1185,334 L1188,343 L1190,351 L1192,358 L1194,369 L1196,374 L1197,384 L1199,394 L1199,404 L1199,414 L1198,424 L1195,434 L1193,439 L1190,447 L1186,454 L1182,459 L1178,464 L1173,470 L1167,475 L1160,480 L1155,483 L1150,486 L1141,490 L1135,492 L1126,495 L1120,496 L1110,498 L1100,499 L1095,500 L1085,500 L1074,500 L1064,500 L1059,500 L1049,499 L1039,499 L1029,498 L1019,498 L1009,497 L999,497 L989,498 L979,498 L969,499 L964,500 L954,502 L944,504 L938,505 L929,507 L919,510 L914,511 L904,514 L899,515 L889,518 L881,520"/>
+<path class="c" d="M677,520 L668,516 L663,514 L655,510 L648,505 L643,502 L638,499 L633,495 L627,490 L621,485 L617,480 L612,475 L608,469 L603,462 L598,454 L595,449 L592,444 L587,435 L585,429 L582,423 L579,414 L577,409 L574,399 L572,394 L570,384 L567,375 L566,369 L564,358 L562,352 L561,343 L559,333 L557,323 L557,318 L555,308 L554,298 L553,288 L552,282 L551,273 L551,263 L551,252 L550,242 L551,232 L551,222 L552,212 L553,207 L555,197 L556,187 L558,182 L560,172 L562,164 L565,157 L567,148 L570,141 L572,134 L575,126 L577,121 L582,111 L584,106 L587,98 L591,91 L594,86 L597,79 L602,71 L605,66 L609,61 L613,55 L618,48 L623,42 L628,36 L633,31 L638,26 L643,21 L648,17 L653,13 L658,10 L665,5 L673,1"/>
+<path class="c" d="M941,0 L949,2 L959,4 L964,5 L974,8 L983,10 L989,12 L999,15 L1004,17 L1013,20 L1019,23 L1025,25 L1034,29 L1039,32 L1046,35 L1054,40 L1059,43 L1064,46 L1070,50 L1077,56 L1083,61 L1088,66 L1093,71 L1097,76 L1101,81 L1105,86 L1110,93 L1114,101 L1116,106 L1120,114 L1123,121 L1125,127 L1127,136 L1130,145 L1131,151 L1133,162 L1135,171 L1136,177 L1137,187 L1138,197 L1140,207 L1140,212 L1142,222 L1143,232 L1144,242 L1145,247 L1146,257 L1148,268 L1150,277 L1151,283 L1153,293 L1155,302 L1156,308 L1159,318 L1160,323 L1162,333 L1165,343 L1166,348 L1168,358 L1170,366 L1171,374 L1173,384 L1173,394 L1173,404 L1172,414 L1170,421 L1167,429 L1165,434 L1160,442 L1155,448 L1150,452 L1145,456 L1140,460 L1131,464 L1125,467 L1117,470 L1110,471 L1100,473 L1090,474 L1079,474 L1069,474 L1059,474 L1049,473 L1039,473 L1029,473 L1019,472 L1009,472 L999,473 L989,473 L979,474 L974,475 L964,477 L954,479 L949,480 L939,482 L931,485 L924,487 L914,490 L909,491 L899,495 L894,496 L884,500 L879,501 L869,504 L864,506 L854,509 L849,510 L838,513 L828,515 L823,516 L813,518 L803,519 L794,520"/>
+<path class="c" d="M747,520 L738,519 L728,518 L718,516 L713,514 L703,512 L698,510 L688,506 L683,504 L674,500 L668,497 L663,494 L657,490 L650,485 L644,480 L638,475 L633,470 L629,464 L625,459 L621,454 L618,449 L613,441 L609,434 L606,429 L603,420 L600,414 L597,406 L595,399 L592,389 L591,384 L589,374 L587,366 L586,358 L585,348 L584,338 L583,328 L582,321 L582,313 L582,303 L582,293 L582,283 L582,273 L583,268 L583,257 L584,247 L586,237 L587,227 L588,222 L590,212 L592,202 L593,197 L595,187 L597,177 L599,172 L602,162 L603,157 L606,146 L608,141 L611,131 L613,126 L617,116 L619,111 L623,102 L625,96 L628,91 L633,82 L636,76 L639,71 L643,66 L648,59 L653,53 L658,48 L663,43 L668,38 L673,34 L678,30 L684,25 L693,20 L698,17 L703,15 L713,10 L718,8 L727,5 L733,3 L743,0"/>
+<path class="c" d="M803,15 L813,14 L823,13 L833,13 L844,13 L854,13 L864,13 L874,14 L884,15 L889,15 L899,16 L909,18 L919,19 L926,20 L934,22 L944,24 L952,25 L959,27 L969,30 L974,31 L984,34 L989,36 L999,39 L1004,41 L1014,45 L1019,48 L1025,50 L1034,55 L1039,58 L1044,61 L1051,66 L1058,71 L1064,76 L1069,81 L1074,86 L1079,91 L1083,96 L1087,101 L1090,106 L1095,113 L1099,121 L1101,126 L1105,135 L1107,141 L1110,150 L1111,157 L1114,167 L1115,172 L1117,182 L1119,192 L1120,199 L1121,207 L1122,217 L1123,227 L1124,237 L1125,242 L1126,252 L1127,263 L1129,273 L1130,281 L1131,288 L1132,298 L1134,308 L1135,316 L1136,323 L1137,333 L1139,343 L1140,350 L1141,358 L1141,369 L1142,379 L1141,389 L1140,396 L1138,404 L1135,411 L1130,419 L1125,424 L1120,429 L1115,432 L1110,435 L1100,438 L1095,440 L1085,442 L1074,443 L1064,444 L1054,444 L1044,444 L1036,444 L1029,444 L1019,445 L1009,445 L999,446 L989,448 L979,449 L974,450 L964,452 L956,454 L949,456 L939,459 L934,461 L924,464 L919,466 L910,470 L904,472 L897,475 L889,478 L883,480 L874,483 L869,485 L859,488 L854,490 L844,493 L838,495 L828,497 L818,499 L813,500 L803,502 L793,503 L783,504 L773,505 L763,505 L753,504 L743,503 L733,502 L724,500 L718,498 L708,495 L703,493 L694,490 L688,487 L683,484 L675,480 L668,475 L663,471 L658,467 L653,462 L648,457 L643,451 L638,444 L635,439 L632,434 L628,427 L624,419 L622,414 L618,404 L617,399 L614,389 L613,383 L611,374 L609,363 L608,353 L608,344 L607,338 L607,328 L607,318 L608,313 L608,303 L609,293 L611,283 L612,273 L613,268 L615,257 L617,247 L619,242 L621,232 L623,226 L625,217 L628,207 L629,202 L632,192 L633,187 L636,177 L638,171 L640,162 L643,154 L645,146 L648,138 L650,131 L653,124 L656,116 L658,111 L662,101 L665,96 L668,91 L673,83 L678,76 L682,71 L686,66 L691,61 L697,56 L703,50 L708,47 L713,43 L718,40 L727,35 L733,32 L738,30 L748,27 L753,25 L763,22 L771,20 L778,19 L788,17 L798,16 L803,15"/>
+<path class="c major" d="M813,40 L823,39 L833,38 L844,38 L854,37 L864,37 L874,38 L884,38 L894,39 L904,40 L909,41 L919,42 L929,44 L938,45 L944,47 L954,49 L960,50 L969,53 L977,56 L984,58 L992,61 L999,64 L1004,66 L1014,71 L1019,73 L1024,76 L1032,81 L1039,86 L1044,90 L1049,94 L1054,99 L1059,104 L1064,110 L1069,116 L1072,121 L1076,126 L1079,133 L1083,141 L1086,146 L1089,157 L1091,162 L1094,172 L1095,177 L1097,187 L1099,197 L1100,202 L1101,212 L1103,222 L1104,232 L1105,242 L1105,247 L1106,257 L1106,268 L1107,278 L1108,288 L1108,298 L1108,308 L1108,318 L1108,328 L1108,338 L1107,348 L1106,358 L1104,363 L1101,374 L1099,379 L1095,385 L1090,390 L1085,395 L1078,399 L1069,403 L1064,405 L1054,408 L1049,409 L1039,411 L1029,413 L1022,414 L1014,415 L1004,417 L995,419 L989,420 L979,423 L974,424 L964,427 L957,429 L949,432 L942,434 L934,437 L929,439 L919,443 L914,445 L904,449 L899,452 L893,454 L884,458 L879,460 L869,464 L864,466 L856,470 L849,472 L841,475 L833,477 L824,480 L818,481 L808,483 L800,485 L793,486 L783,487 L773,487 L763,487 L753,486 L743,485 L738,484 L728,482 L719,480 L713,477 L706,475 L698,471 L693,468 L687,464 L680,459 L674,454 L669,449 L664,444 L660,439 L656,434 L653,429 L648,420 L645,414 L643,409 L639,399 L637,394 L635,384 L633,374 L632,369 L631,358 L631,348 L631,338 L632,328 L633,319 L633,313 L635,303 L637,293 L638,288 L641,278 L643,270 L645,263 L648,254 L650,247 L653,239 L655,232 L658,224 L660,217 L663,209 L665,202 L668,195 L671,187 L673,180 L676,172 L678,165 L681,157 L683,151 L686,141 L688,136 L693,126 L695,121 L698,115 L703,106 L706,101 L710,96 L713,91 L718,85 L723,80 L728,75 L734,71 L741,66 L748,61 L753,58 L759,56 L768,52 L773,50 L783,47 L788,45 L798,43 L808,41 L813,40"/>
+    <circle class="peak" cx="980" cy="140" r="4"/>
+  </svg>
+  <div class="hero-inner">
+    <h1 class="name">Andy<br>Herbin</h1>
+    <p class="role">Program management for AI risk and controls. Former U.S. Army intelligence officer.</p>
+    <section class="bluf" aria-labelledby="bluf-title">
+      <h2 id="bluf-title">Bottom line up front</h2>
+      <p>I run programs that find where AI can go wrong and build the controls that catch it early. Ten years in Army intelligence, four at Google, an MIT Sloan MBA, and PMP and AIGP certifications.</p>
+    </section>
+    <div class="actions">
+      <a class="button" href="Herbin_Resume.pdf">Download resume (PDF)</a>
+      <a href="https://www.linkedin.com/in/andyherbin/">LinkedIn</a>
+      <a href="mailto:andy@andyherbin.com">andy@andyherbin.com</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="section" aria-labelledby="work">
+    <h2 id="work">Recent work</h2>
+    <div class="section-body">
+      <article class="project">
+        <h3><a href="https://github.com/andyherbin/coj-ai-threat-model">City of Jacksonville AI threat model</a></h3>
+        <p>An outside-in assessment of how a city government's AI use could fail or be exploited, built from public sources. Key judgments, a CRISC-style risk register, and mappings to the major AI security frameworks.</p>
+        <ul class="tags" aria-label="Frameworks">
+          <li>OWASP LLM Top 10 (2026)</li><li>MITRE ATLAS</li><li>NIST AI RMF</li>
+        </ul>
+      </article>
+      <article class="project">
+        <h3><a href="https://github.com/andyherbin/state-ai-governance-wargame">State AI governance war game</a></h3>
+        <p>A multi-method war game on how U.S. states can prepare for AI under deep uncertainty, with an open model and data. It scores 7 policy portfolios across 20 scenarios and stress-tests them with 5,000 Monte Carlo runs.</p>
+        <ul class="tags" aria-label="Methods">
+          <li>Matrix game</li><li>Red team</li><li>Monte Carlo robustness model</li>
+        </ul>
+      </article>
+      <article class="project">
+        <h3><a href="https://github.com/andyherbin/job-search-system">Job search system</a></h3>
+        <p>A human-in-the-loop job search system built as a Claude plugin. Claude scouts roles, tailors resumes, and keeps the records. You make every decision and submit every application.</p>
+        <ul class="tags" aria-label="Built with">
+          <li>Claude Code</li><li>MCP</li><li>Open source</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="experience">
+    <h2 id="experience">Experience</h2>
+    <div class="section-body">
+      <div class="job">
+        <div class="job-head"><h3>Independent AI risk practice</h3><span class="when">2026 – present</span></div>
+        <p>Red-team reviews of proposals for AI-enabled intelligence and detection systems, plus the public projects above.</p>
+      </div>
+      <div class="job">
+        <div class="job-head"><h3>Google, Senior Solutions Consultant</h3><span class="when">2022 – 2026</span></div>
+        <p>Owned self-help strategy for Chat, Drive, Vids, and other Workspace apps. Led 11 A/B experiments that lifted Google Chat's self-help satisfaction from 38% to 46%. Built an AI Studio app that replaced a 3,318-task manual review. Took on Gemini adoption work beyond my core scope. Rated Outstanding Impact in 2024 and 2025.</p>
+      </div>
+      <div class="job">
+        <div class="job-head"><h3>U.S. Army, Intelligence Officer</h3><span class="when">10 years</span></div>
+        <p>Managed intelligence production for 108 people supporting Operation Inherent Resolve at U.S. Central Command, and contributed to executive products including the President's Daily Brief. In U.S. Army Europe, served as intelligence and security officer and led the NSA accreditation of two secure facilities. Started my career as an intelligence analyst.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="education">
+    <h2 id="education">Education and credentials</h2>
+    <div class="section-body">
+      <ul class="plain">
+        <li><strong>MIT Sloan.</strong> MBA, data and analytics concentration.</li>
+        <li><strong>Wellesley College.</strong> BA, International Relations.</li>
+        <li><strong>Certifications.</strong> PMP (PMI), AIGP (IAPP).</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="contact">
+    <h2 id="contact">Contact</h2>
+    <div class="section-body">
+      <ul class="plain">
+        <li><strong>Email.</strong> <a href="mailto:andy@andyherbin.com">andy@andyherbin.com</a></li>
+        <li><strong>LinkedIn.</strong> <a href="https://www.linkedin.com/in/andyherbin/">linkedin.com/in/andyherbin</a></li>
+        <li><strong>GitHub.</strong> <a href="https://github.com/andyherbin">github.com/andyherbin</a></li>
+      </ul>
+      <p>Based in Jacksonville, Florida. Open to remote or Jacksonville-hybrid roles.</p>
+    </div>
+  </section>
+</main>
+
+<footer>Andy (Andrea) Herbin</footer>
+</body>
+</html>
