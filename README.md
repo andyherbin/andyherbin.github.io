@@ -2,9 +2,9 @@
 
 Source for [andyherbin.github.io](https://andyherbin.github.io/). The site itself is `index.html`. This README is what visitors to the repository see.
 
-**Program management for AI risk and controls. PMP and AIGP certified. Former U.S. Army intelligence officer.**
+**Strategy and program management for AI and risk. PMP and AIGP certified. Former U.S. Army intelligence officer.**
 
-I run programs that find where AI can go wrong and build the controls that catch it early. Ten years in Army intelligence, four at Google, an MIT Sloan MBA.
+I set strategy and run programs that find where AI can go wrong, then build the controls that catch it early. Ten years in Army intelligence, four at Google, an MIT Sloan MBA.
 
 [Resume (PDF)](https://andyherbin.github.io/Herbin_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/andyherbin/) · [andy@andyherbin.com](mailto:andy@andyherbin.com)
 
