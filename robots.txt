@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://andyherbin.github.io/sitemap.xml
